@@ -1,0 +1,22 @@
+name: Monitor MT5 Trading Signals
+
+on:
+  schedule:
+    - cron: '0 9 * * *'
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v2
+
+      - name: Monitor MT5 Trading Signals
+        run: |
+          echo 'Monitoring MT5 trading signals...'
+          # Add actual monitoring script here.
+
+      - name: Send Email Alerts
+        run: |
+          echo 'Sending email alerts...'
+          # Add email sending script here.  
